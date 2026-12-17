@@ -1,0 +1,6 @@
+data/posts_hydrated.csv
+data/raw/
+data/standardized/
+data/language_v1/
+__pycache__/
+.DS_Store
